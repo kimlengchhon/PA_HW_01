@@ -135,4 +135,6 @@ The analysis is finished using sample data. The next step is to collect real sur
 
 ## Credits
 
-Chhon Kimleng (ID: 16023). Course material: Data Analysis Lifecycle.
+Kimleng @kimlengchhon
+Course material: Data Analysis Lifecycle.
+
