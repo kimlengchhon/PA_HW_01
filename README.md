@@ -135,6 +135,6 @@ The analysis is finished using sample data. The next step is to collect real sur
 
 ## Credits
 
-Kimleng @kimlengchhon
-Course material: Data Analysis Lifecycle.
+- Chhon Kimleng (@kimlengchhon)
+- Course: <Data Analytic>
 
