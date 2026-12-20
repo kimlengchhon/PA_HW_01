@@ -5,7 +5,7 @@
 
 This project uses a smell test and survey to find out which flower scent young people in Cambodia like most, and to check if a perfume made from that scent can make a profit.
 
-> **Note:** The survey data and costs in this repository are sample data I made up to show how the analysis works. They are not real survey results. To use real data, replace `data/survey_raw.csv` and run `analysis.py` again.
+> **Note:** The survey data and costs in this repository are sample data I made up to show how the analysis works. They are not real survey results.
 
 ## Demo Link
 
@@ -98,7 +98,7 @@ The shop needs to sell 85 bottles a month to cover its costs. At 150 bottles a m
 
 ## Setup
 
-This repository has the README, the data files, the charts, and the Python script.
+This repository only has the project write-up (`README.md`) and the chart images (`images/`). There is nothing to install or run.
 
 ```bash
 # Clone the repository
@@ -106,13 +106,9 @@ git clone https://github.com/kimlengchhon/PA_HW_01.git
 
 # Go into the project folder
 cd PA_HW_01
-
-# Install the libraries and run the analysis
-pip install pandas numpy matplotlib
-python analysis.py
 ```
 
-The script saves the cleaned data in `data/survey_clean.csv` and the charts in `images/`.
+If I collect real survey data and supplier prices later, I will add the data files and update the charts here.
 
 ## Approach
 
@@ -135,7 +131,7 @@ The main limits are the small sample of 100 people and the cost numbers, which a
 
 ## Status
 
-The analysis is finished using sample data. The next step is to collect real survey answers and supplier prices, then run `analysis.py` again to update the charts.
+The analysis is finished using sample data. The next step is to collect real survey answers and supplier prices, then update the numbers and charts.
 
 ## Credits
 
