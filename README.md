@@ -136,5 +136,5 @@ The analysis is finished using sample data. The next step is to collect real sur
 ## Credits
 
 - Chhon Kimleng (@kimlengchhon)
-- Course: <Data Analytic>
+- Course: Data Analytic
 
